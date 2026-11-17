@@ -1,0 +1,1 @@
+Zila Lang · A small, readable language that compiles straight to machine code. The examples are checked against `examples/*.zila`; the grammar is `docs/zila.ebnf`. This wiki mirrors the [documentation site](https://github.com/code4performance/zila/blob/main/docs/index.html).
